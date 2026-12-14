@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Shoniii 💗</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sparkles"></div>
+
+  <header class="top-note">
+    A LITTLE SURPRISE, JUST FOR YOU ✨
+  </header>
+
+  <main>
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="screen welcome-screen" id="welcomeScreen">
+      <div class="welcome-content">
+
+        <div class="birthday-logo">
+          <img src="logo2.jpg" alt="Shoniii Birthday Photo">
+        </div>
+
+        <p class="eyebrow">MADE WITH LOVE</p>
+
+        <h1>
+          A little something<br>
+          for you, Shoniii
+        </h1>
+
+        <div class="two-hearts">
+          <span class="heart heart-one">♥</span>
+          <span class="heart heart-two">♥</span>
+        </div>
+
+        <p class="welcome-line">
+          There is a little surprise waiting inside...
+        </p>
+
+        <button class="primary-button" id="readButton">
+          Read in Dil 💗
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 2: PASSWORD -->
+    <section class="screen login-screen hidden" id="loginScreen">
+      <div class="login-card">
+
+        <div class="birthday-logo">
+          <img src="logo2.jpg" alt="Shoniii Birthday Photo">
+        </div>
+
+        <p class="eyebrow">A SPECIAL SURPRISE</p>
+
+        <h2>Hey, Shoniii!</h2>
+
+        <p class="muted">
+          Enter the secret code to open your birthday surprise 💌
+        </p>
+
+        <div class="pin-display">
+          <span class="pin-dot"></span>
+          <span class="pin-dot"></span>
+          <span class="pin-dot"></span>
+          <span class="pin-dot"></span>
+        </div>
+
+        <div class="keypad">
+          <button data-key="1">1</button>
+          <button data-key="2">2</button>
+          <button data-key="3">3</button>
+
+          <button data-key="4">4</button>
+          <button data-key="5">5</button>
+          <button data-key="6">6</button>
+
+          <button data-key="7">7</button>
+          <button data-key="8">8</button>
+          <button data-key="9">9</button>
+
+          <button class="utility" data-key="clear">⌫</button>
+          <button data-key="0">0</button>
+          <button class="utility" data-key="enter">↵</button>
+        </div>
+
+        <p class="hint" id="hint">
+          A little secret between us 💗
+        </p>
+
+        <button class="text-button" id="backToWelcome">
+          ← Back
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 3: SPECIAL SURPRISE -->
+    <section class="screen surprise-screen hidden" id="surpriseScreen">
+      <div class="surprise-card">
+
+        <div class="surprise-icon">🎁</div>
+
+        <p class="eyebrow">A LITTLE QUESTION FOR YOU</p>
+
+        <h2>A Special Surprise</h2>
+
+        <p class="surprise-subtitle">Just for you ❤️</p>
+
+        <div class="surprise-heart">💗</div>
+
+        <p class="surprise-question">
+          Do you want to see?
+        </p>
+
+        <div class="surprise-buttons">
+          <button class="primary-button yes-button" id="yesButton">
+            Yes 💗
+          </button>
+
+          <button class="primary-button no-button" id="noButton">
+            No 🙈
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 4: NO RESPONSE -->
+    <section class="screen no-screen hidden" id="noScreen">
+      <div class="no-card">
+
+        <div class="no-emoji">🥺💔</div>
+
+        <p class="eyebrow">OH NOOO!</p>
+
+        <h2>NO Q KIYA?? 😭</h2>
+
+        <p class="no-message">
+          Aisa nhi karna chye tha yaarrr
+        </p>
+
+        <h3>MEIN NARAZ HUN 😤</h3>
+
+        <div class="no-emoji-bottom">🥺👉👈</div>
+
+        <p class="no-subtitle">
+          Chalo ab wapis jao aur YES karo 💗
+        </p>
+
+        <button class="primary-button" id="goBackYesButton">
+          Jao Wapis 💕
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 5: CELEBRATION -->
+    <section class="screen celebration-screen hidden" id="celebrationScreen">
+      <div class="celebration-card">
+
+        <div class="celebration-decoration">🎀 ✨ 🎉</div>
+
+        <div class="celebration-cake">🎂</div>
+
+        <p class="eyebrow">A SPECIAL DAY IS HERE</p>
+
+        <h2>Time to Celebrate!</h2>
+
+        <p class="celebration-message">
+          The countdown is over... Let's celebrate!
+        </p>
+
+        <div class="celebration-hearts">💗 💖 💗</div>
+
+        <button class="primary-button celebrate-button" id="celebrateButton">
+          Let's Celebrate! 🎉
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 6: BIRTHDAY -->
+    <section class="screen birthday-screen hidden" id="birthdayScreen">
+      <div class="birthday-card">
+
+        <div class="birthday-logo">
+          <img src="logo2.jpg" alt="Shoniii Birthday Photo">
+        </div>
+
+        <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+        <!-- NEW BIRTHDAY CAKE IMAGE -->
+        <div class="birthday-cake-image">
+          <img src="birthday-cake.png" alt="Happy Birthday Shoniii Cake">
+        </div>
+
+        <p class="script-line">
+          A little wish, with lots of love…
+        </p>
+
+        <h2>
+          Happy Birthday,<br>
+          <span>Shoniii!</span> 💗
+        </h2>
+
+        <div class="divider">✦</div>
+
+        <p class="wish">
+          May your day be filled with endless smiles,
+          beautiful surprises, sweet moments and all
+          the happiness your heart can hold.
+          Keep shining, keep smiling, and never stop
+          being your wonderful self.
+        </p>
+
+        <p class="wish-emphasis">
+          You deserve a beautiful year ahead. 🌷
+        </p>
+
+        <button class="primary-button" id="letterButton">
+          Open your little letter 💌
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 7: LETTER -->
+    <section class="screen letter-screen hidden" id="letterScreen">
+      <article class="letter-card">
+
+        <div class="letter-flower">🌸</div>
+
+        <p class="eyebrow">JUST FOR YOU</p>
+
+        <h2>Dear Shoniii,</h2>
+
+        <p>
+          Some people make ordinary days feel a little
+          brighter just by being themselves.
+          You are one of those people.
+        </p>
+
+        <p>
+          I hope this new chapter brings you peaceful days,
+          genuine laughter, lovely memories and reasons
+          to feel proud of yourself.
+        </p>
+
+        <p>
+          Thank you for being you.
+          Have the sweetest birthday ever!
+        </p>
+
+        <p class="signature">
+          With warm wishes, <span>❤️</span>
+        </p>
+
+        <button class="primary-button" id="backButton">
+          Back to your birthday ✨
+        </button>
+
+        <button class="primary-button memories-button" id="memoriesButton">
+          See Our Beautiful Memories 🌸
+        </button>
+
+      </article>
+    </section>
+
+
+    <!-- PAGE 8: BEAUTIFUL MEMORIES -->
+    <section class="screen memories-screen hidden" id="memoriesScreen">
+      <div class="memories-card">
+
+        <div class="memory-decoration">✦ 🌸 ✦</div>
+
+        <p class="eyebrow">A COLLECTION OF SPECIAL MOMENTS</p>
+
+        <h2 class="memories-heading">
+          Our Beautiful Memories
+        </h2>
+
+        <p class="memories-subtitle">
+          Some moments are too special to forget...
+        </p>
+
+        <div class="memory-divider">
+          <span>♥</span>
+        </div>
+
+        <div class="memories-gallery">
+
+          <div class="memory-item">
+            <div class="memory-photo">
+              <img src="memory1.webp" alt="Beautiful memory in a light blue dress">
+            </div>
+
+            <p class="memory-caption">
+              A Little Moment of Beauty 🌸
+            </p>
+
+            <p class="memory-description">
+              Some moments are beautiful without even trying.
+            </p>
+          </div>
+
+          <div class="memory-item center-memory">
+            <div class="memory-photo">
+              <img src="memory3.webp" alt="A special memory">
+            </div>
+
+            <p class="memory-caption">
+              The Memory That Makes It Special ❤️
+            </p>
+
+            <p class="memory-description">
+              Every beautiful story has its own special place.
+            </p>
+          </div>
+
+          <div class="memory-item">
+            <div class="memory-photo">
+              <img src="memory2.jpeg" alt="Beautiful memory in a black dress">
+            </div>
+
+            <p class="memory-caption">
+              Elegance in Every Moment ✨
+            </p>
+
+            <p class="memory-description">
+              A picture can hold a thousand lovely memories.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="memories-ending">
+          <span>♡</span>
+          <p>May these little moments always bring a smile.</p>
+          <span>♡</span>
+        </div>
+
+        <button class="primary-button memories-back-button" id="memoriesBackButton">
+          ← Back to Your Letter
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bottom-note">
+    Made with <span>♥</span> for a very special birthday
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
